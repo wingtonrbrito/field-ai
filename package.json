@@ -1,0 +1,42 @@
+{
+  "name": "field-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@google-cloud/documentai": "^8.12.0",
+    "@google/generative-ai": "^0.22.0",
+    "@heroicons/react": "^2.2.0",
+    "@mantine/core": "^8.3.1",
+    "@mantine/dropzone": "^8.3.1",
+    "@mantine/form": "^8.3.1",
+    "@mantine/hooks": "^8.3.1",
+    "@mantine/notifications": "^8.3.1",
+    "@tabler/icons-react": "^3.35.0",
+    "@tanstack/react-query": "^4.41.0",
+    "@trpc/client": "^10.45.2",
+    "@trpc/next": "^10.45.2",
+    "@trpc/react-query": "^10.45.2",
+    "@trpc/server": "^10.45.2",
+    "next": "15.5.3",
+    "postcss-preset-mantine": "^1.18.0",
+    "postcss-simple-vars": "^7.0.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "superjson": "^2.2.2",
+    "zod": "^4.1.11"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "puppeteer": "^24.22.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
